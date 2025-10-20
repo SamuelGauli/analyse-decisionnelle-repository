@@ -1,0 +1,7 @@
+Dataset: data_test.csv
+
+Actions retenues : Action-18, Action-11, Action-8, Action-20, Action-19, Action-5, Action-4, Action-13, Action-10, Action-6
+Coût total : 498000
+Profit total : 99080.00
+Temps d'exécution : 0.0032 s
+Memoire (RSS) : 93.04 MB
